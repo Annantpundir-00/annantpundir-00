@@ -15,21 +15,7 @@ I'm a Computer Science student passionate about **Cybersecurity, Web Development
 
 ---
 
-## 🛠️ Tech Stack
 
-### 💻 Languages
-C++ • Python • JavaScript • HTML • CSS
-
-### 🌐 Web Development
-React • Node.js • REST APIs
-
-### 🔐 Cybersecurity
-Linux • Networking • Web Security • Security Tools
-
-### 🔧 Tools
-Git • GitHub • VS Code
-
----
 
 ## 🚀 Currently Focused On
 
