@@ -1,7 +1,7 @@
 # Annant Pundir
 
 **Cybersecurity Undergraduate | Full-Stack Developer — ML-Driven Defense Systems**
-Roorkee, India · VIT Bhopal University (Expected March 2029)
+
 
 [LinkedIn](https://www.linkedin.com/in/annant-pundir-1467453ba) · [Email](mailto:annantpundirr43@gmail.com) · [GitHub](https://github.com/Annantpundir-00)
 
