@@ -5,6 +5,10 @@ Roorkee, India · VIT Bhopal University (Expected March 2029)
 
 [LinkedIn](https://www.linkedin.com/in/annant-pundir-1467453ba) · [Email](mailto:annantpundirr43@gmail.com) · [GitHub](https://github.com/Annantpundir-00)
 
+<p align="center">
+  <img src="./portrait.svg" alt="Animated ASCII Portrait of Annant Pundir" width="370" />
+</p>
+
 ---
 
 ## About
